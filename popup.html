@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ConsultantNotes</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { width: 320px; font-family: system-ui, sans-serif; padding: 16px; }
+    h1 { font-size: 14px; margin-bottom: 12px; }
+    #note-text { width: 100%; height: 120px; padding: 8px; border: 1px solid #ccc; border-radius: 6px; font-size: 14px; resize: none; }
+    #tag-field { width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 6px; font-size: 14px; margin: 8px 0; }
+    .controls { display: flex; gap: 8px; align-items: center; margin: 8px 0; }
+    #mic-btn { flex: 1; padding: 10px; border: none; border-radius: 6px; background: #2563eb; color: white; font-size: 14px; cursor: pointer; }
+    #mic-btn:hover { background: #1d4ed8; }
+    #mic-btn.listening { background: #dc2626; }
+    #save-btn { padding: 10px 16px; border: none; border-radius: 6px; background: #16a34a; color: white; font-size: 14px; cursor: pointer; }
+    #save-btn:hover { background: #15803d; }
+    #status { font-size: 12px; color: #666; margin-top: 8px; min-height: 18px; }
+  </style>
+</head>
+<body>
+  <h1>ConsultantNotes</h1>
+  <textarea id="note-text" placeholder="Speak or type your note..."></textarea>
+  <input type="text" id="tag-field" placeholder="Tag (e.g. #acme-integration)">
+  <div class="controls">
+    <button type="button" id="mic-btn">Record</button>
+    <button type="button" id="save-btn">Save</button>
+  </div>
+  <div id="status"></div>
+  <script src="src/popup.js"></script>
+</body>
+</html>
